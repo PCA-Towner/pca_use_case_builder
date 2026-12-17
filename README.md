@@ -8,7 +8,7 @@ The use cases that come out of it are the starting point for the next engagement
 
 ## Where it fits in the engagement cycle
 
-Both engagements belong to Stage B, Baseline, of the Parker Creek engagement model.
+Both engagements belong to Stage B, Baseline, of the Parker Creek engagement model.  This enables **Zero data retention** with Enterpise clients to maintain Frontier Safeguards.  Your information about your business processes stays in you Enterprise and you have a foundation example to build on while developing Agents that can use the API in addition to   
 
 | | Business to Use-Case | Internal Agentic Platform |
 |---|---|---|
